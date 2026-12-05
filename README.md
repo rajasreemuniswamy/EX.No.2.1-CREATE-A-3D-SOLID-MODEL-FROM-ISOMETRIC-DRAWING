@@ -13,7 +13,7 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 ## PROCEDURE
 
  1. Creating a New Design,Open Autodesk Fusion 360 and click on New Design to create a new workspace. Select the Create Sketch option from the toolbar and choose the Front Plane (Front View) to begin creating the sketch.
-        <img width="370" height="132" alt="Screenshot 2026-11-29 145423" src="https://github.com/user-attachments/assets/b76798a5-f386-4a5f-884f-be64ad2d310c" />
+        <img width="450" height="192" alt="Screenshot 2026-11-29 145423" src="https://github.com/user-attachments/assets/b76798a5-f386-4a5f-884f-be64ad2d310c" />
 
 2. Select the Two-Point Rectangle tool and draw a rectangle with a horizontal length of 100 mm and a vertical height of 60 mm. Position the rectangle along the centreline and use the Dimension tool to enter the exact measurements.
 
@@ -25,7 +25,7 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 
 5. Select the Circle tool and draw a circle with a diameter of 20 mm. Position its centre 15 mm horizontally and vertically from the reference point. Click Finish Sketch and extrude both the square and circular profiles by 5 mm.
 
-<img width="380" height="137" alt="Screenshot 2026-12-05 184311" src="https://github.com/user-attachments/assets/66cda378-4d11-4a50-bd01-bd008a77d471" />
+<img width="420" height="187" alt="Screenshot 2026-12-05 184311" src="https://github.com/user-attachments/assets/66cda378-4d11-4a50-bd01-bd008a77d471" />
 
 
 6. Create another sketch on the top face and select the Two-Point Rectangle tool. Draw a square with dimensions of 30 mm × 30 mm and position it 35 mm from the specified end of the vertical reference line. Finish the sketch and extrude the square by 10 mm.
@@ -33,12 +33,12 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 
 7. Applying the Chamfer Operation,Go to the Modify menu and select the Chamfer tool. Choose Equal Distance Chamfer and select the required edges of the model. Enter the required dimensions and adjust the arrow to obtain a 45-degree chamfer, then click OK to apply the changes.
 
-<img width="370" height="135" alt="Screenshot 2026-11-12 124835" src="https://github.com/user-attachments/assets/1bd1f9e5-89bd-4ffb-ad0b-4ae00b364871" />
+<img width="420" height="175" alt="Screenshot 2026-11-12 124835" src="https://github.com/user-attachments/assets/1bd1f9e5-89bd-4ffb-ad0b-4ae00b364871" />
 
 
 8. Go to the Design menu and select Drawing from Design. Choose the Manual option and select the ISO standard. Place the Front, Top, Side and Isometric views on the drawing sheet, add the required dimensions and arrange them clearly before saving the completed drawing.
 
-<img width="372" height="151" alt="Screenshot 2026-11-30 183129" src="https://github.com/user-attachments/assets/3d933def-d3a2-476f-81a2-1f07c0917159" />
+<img width="422" height="191" alt="Screenshot 2026-11-30 183129" src="https://github.com/user-attachments/assets/3d933def-d3a2-476f-81a2-1f07c0917159" />
 
 
 
@@ -46,14 +46,13 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 
 <img width="300" height="175" alt="Screenshot 2026-12-05 184647" src="https://github.com/user-attachments/assets/2679b1ec-a3c5-40ce-8e69-7bc12d3d04e4" />
 
-<img width="292" height="120" alt="Screenshot 2026-12-05 184605" src="https://github.com/user-attachments/assets/673de280-8927-4991-b10a-687a13b297ef" />
+<img width="322" height="170" alt="Screenshot 2026-12-05 184605" src="https://github.com/user-attachments/assets/673de280-8927-4991-b10a-687a13b297ef" />
 
 
-![image](https://user-images.githubusercontent.com/113594316/198495472-9a69edb1-f0c6-470c-b9ae-fe282fa6a678.png)
 
 ## OUTPUT
 
-<img width="380" height="350" alt="Screenshot 2026-10-21 140032" src="https://github.com/user-attachments/assets/51bea9e4-119b-495c-80fc-779b9448e948" />
+<img width="480" height="400" alt="Screenshot 2026-10-21 140032" src="https://github.com/user-attachments/assets/51bea9e4-119b-495c-80fc-779b9448e948" />
 
 
 ## RESULT: 
