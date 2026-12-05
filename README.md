@@ -14,7 +14,7 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 
  1. Creating a New Design,Open Autodesk Fusion 360 and click on New Design to create a new workspace. Select the Create Sketch option from the toolbar and choose the Front Plane (Front View) to begin creating the sketch.
 
-<img width="300" height="102" alt="Screenshot 2026-11-29 145423" src="https://github.com/user-attachments/assets/b76798a5-f386-4a5f-884f-be64ad2d310c" />
+<img width="350" height="122" alt="Screenshot 2026-11-29 145423" src="https://github.com/user-attachments/assets/b76798a5-f386-4a5f-884f-be64ad2d310c" />
 
 2. Select the Two-Point Rectangle tool and draw a rectangle with a horizontal length of 100 mm and a vertical height of 60 mm. Position the rectangle along the centreline and use the Dimension tool to enter the exact measurements.
 
